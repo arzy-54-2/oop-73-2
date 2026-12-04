@@ -66,3 +66,9 @@ class D(C,B):
         
 test_obj = D()
 print(D.mro())
+
+# import random
+#
+# print(random)
+
+import random
