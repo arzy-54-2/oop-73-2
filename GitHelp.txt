@@ -27,3 +27,7 @@
 13) git branch -d name_branch       | Удаление ветки локально
 14) git push origin --delete name_branch   | Удаление в GitHub
 15) git merge name_branch        | Для слияния веток
+
+py -m venv name_venv
+python -m venv name_venv
+python3 -m venv name_venv
