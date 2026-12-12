@@ -69,7 +69,7 @@ def repeat_decorator(value):
         def wrapper(name):
             for i in range(value):
                 sms.role == admin
-                sms.command
+                sms.command    # матрешка
 
         return wrapper
     return decorator
@@ -92,6 +92,29 @@ class OldClass:
         print("Old method!!")
 
 testh_obj = OldClass()
+import time
+
+def timer_decorator(func):
+    def wrapper(*args, **kwargs):
+        start = time.time()
+
+        func(*args, **kwargs)
+
+        end = time.time()
+        print(f"Время выполнения: {end - start:.4f} секунд")
+
+    return wrapper
+
+
+@timer_decorator
+def calculate():
+    for i in range(1000000):
+        pass
+
+    print("Вычисление завершено!")
+
+
+calculate() #измеряет, сколько времени выполняется функция.
 
 # print(type(test_obj))
 # test_obj.old_method()
